@@ -1,19 +1,19 @@
 {
-  "gerado_em": "2026-12-11T02:15:02Z",
+  "gerado_em": "2026-12-12T02:04:07Z",
   "fonte": "https://ru.unb.br/cardapio-refeitorio/",
   "semana": {
     "inicio": "2026-11-30",
-    "fim": "2026-12-06",
-    "rotulo": "Semana 03"
+    "fim": "2026-12-20",
+    "rotulo": "Semana 01"
   },
   "campi": [
     {
       "id": "darcy-ribeiro",
       "nome": "Darcy Ribeiro",
-      "pdf": "https://ru.unb.br/wp-content/uploads/2026/12/Darcy-Ribeiro-Semana-03-30-11-a-06-12.pdf",
+      "pdf": "https://ru.unb.br/wp-content/uploads/2026/12/Darcy-Ribeiro-Semana-01-14-12-a-20-12.pdf",
       "dias": [
         {
-          "data": "2026-11-30",
+          "data": "2026-12-14",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -25,14 +25,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -52,21 +46,19 @@
                       "nome": "Pão francês",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
                       "nome": "Pão careca",
                       "alternativa": true,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
                       "nome": "Pão integral",
                       "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -81,7 +73,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -93,7 +85,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Carne desfiada",
+                      "nome": "Ovos mexidos com tomate e manjericão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -117,7 +109,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Homus de grão de bico",
+                      "nome": "Geleia de maçã com chia e canela",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -148,7 +140,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alface lisa com agrião",
+                      "nome": "Repolho roxo",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -160,7 +152,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Picles de cebola",
+                      "nome": "Abobrinha ralada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -172,7 +164,15 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Ácido",
+                      "nome": "Chipotle",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "pimenta"
+                      ],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Limão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -184,10 +184,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Frango assado com manjericão",
+                      "nome": "Frango com creme de milho",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -196,10 +196,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Quiche de legumes e lentilha gratinada",
+                      "nome": "Quibe de legumes com quinoa gratinado",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -208,7 +208,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Refogado de lentilha, couve-flor e brócolis",
+                      "nome": "Tomate recheado com quinoa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -220,9 +220,161 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Jardineira verde (chuchu e abobrinha)",
+                      "nome": "Cenoura cozida",
                       "alternativa": false,
                       "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Acompanhamentos",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Arroz branco e integral",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Feijão preto",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Sobremesa",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Maçã",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Bebida (refresco de)",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Jabuticaba",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "jantar",
+              "nome": "Jantar",
+              "observacao": "Mesa de apoio: água, farinha, molho de pimenta, vinagre, azeite e sal. Cardápio sujeito a alteração.",
+              "categorias": [
+                {
+                  "nome": "Salada 1",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Alface crespa",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Salada 2",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Cenoura ralada com passas",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Molho para salada",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Gengibre",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "soja"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal",
+                  "trilha": "padrao",
+                  "itens": [
+                    {
+                      "nome": "Bife de panela",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal ovolacto-",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Strogonoff de berinjela com cogumelos",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Nhoque à bolonhesa de soja",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "soja",
+                        "trigo"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Sopa",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Creme de cebola com alho poró",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Torrada",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Torrada",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "trigo"
+                      ],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -268,7 +420,272 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Morango",
+                      "nome": "Jabuticaba",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "data": "2026-12-15",
+          "refeicoes": [
+            {
+              "tipo": "cafe-da-manha",
+              "nome": "Café da manhã",
+              "observacao": "Mesa de apoio: água, achocolatado, açúcar e adoçante. Cardápio sujeito a alteração.",
+              "categorias": [
+                {
+                  "nome": "Bebidas",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Leite Integral OU Bebida de Soja",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Café OU Chá",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Panificação",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Pão francês",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Pão careca",
+                      "alternativa": true,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Pão integral",
+                      "alternativa": true,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Gordura",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Manteiga",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Creme Vegetal",
+                      "alternativa": true,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Complemento",
+                  "trilha": "padrao",
+                  "itens": [
+                    {
+                      "nome": "Patê de frango",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Complemento ovolacto-",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Queijo minas",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Complemento",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Homus de grão de bico",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Fruta",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Melão",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "almoco",
+              "nome": "Almoço",
+              "observacao": "Mesa de apoio: água, farinha, molho de pimenta, vinagre, azeite e sal. Cardápio sujeito a alteração.",
+              "categorias": [
+                {
+                  "nome": "Salada 1",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Alface com chicória",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Salada 2",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Tomate, cebola, pimentão em cubos",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Molho para salada",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Gengibre",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Limão",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal",
+                  "trilha": "padrao",
+                  "itens": [
+                    {
+                      "nome": "Suíno com cebola caramelizada",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "suino"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal ovolacto-",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Ovos mexidos com castanhas",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "oleaginosa"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Bolinho de feijão branco com couve",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "trigo"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Guarnição",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Quibebe de mandioca",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Acompanhamentos",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Arroz branco e integral",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Feijão carioca",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Sobremesa",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Banana",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Bebida (refresco de)",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Goiaba",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -287,7 +704,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Mix de folhas",
+                      "nome": "Acelga com agrião",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -299,7 +716,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Beterraba ralada",
+                      "nome": "Beterraba cozida",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -311,7 +728,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Hortelã",
+                      "nome": "Pesto",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -323,11 +740,9 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Lagarto ao molho escuro",
+                      "nome": "Filé de frango ao molho bechamel",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -337,9 +752,11 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Baião de dois com queijo coalho",
+                      "nome": "Batalhoada",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "ovo"
+                      ],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -349,11 +766,9 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Tomate recheado com soja 450",
+                      "nome": "Guisado de lentilha",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -363,7 +778,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme de abóbora",
+                      "nome": "Creme de ervilha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -395,7 +810,7 @@
                       "alergenicos_status": "identificados"
                     },
                     {
-                      "nome": "Feijão preto",
+                      "nome": "Feijão carioca",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -419,7 +834,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Morango",
+                      "nome": "Goiaba",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -431,7 +846,7 @@
           ]
         },
         {
-          "data": "2026-12-01",
+          "data": "2026-12-16",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -443,14 +858,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -470,25 +879,17 @@
                       "nome": "Pão francês",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Pão careca ou",
+                      "nome": "Pão careca",
                       "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Opção extra",
-                  "trilha": null,
-                  "itens": [
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
                     {
-                      "nome": "Pão de queijo",
-                      "alternativa": false,
+                      "nome": "Pão integral",
+                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     }
@@ -505,7 +906,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -517,7 +918,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Frango desfiado",
+                      "nome": "Carne bovina desfiada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -529,7 +930,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Queijo minas",
+                      "nome": "Queijo muçarela",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -572,426 +973,6 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alface com chicória",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Salada 2",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Abobrinha cozida com orégano",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Molho para salada",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Chipotle",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Limão",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal",
-                  "trilha": "padrao",
-                  "itens": [
-                    {
-                      "nome": "Suíno ao molho de bacon",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal ovolacto-",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Ovos assados ao sugo",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "ovo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Berinjela recheada com homus de grão de bico",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Guarnição",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Cenoura refogada com salsinha",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Acompanhamentos",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Arroz branco e integral",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Feijão carioca",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Sobremesa",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Maçã",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Bebida (refresco de)",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Acerola",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "tipo": "jantar",
-              "nome": "Jantar",
-              "observacao": "Mesa de apoio: água, farinha, molho de pimenta, vinagre, azeite e sal. Cardápio sujeito a alteração.",
-              "categorias": [
-                {
-                  "nome": "Salada 1",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Acelga",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Salada 2",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Salada de macarrão",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Molho para salada",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Manjericão",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal",
-                  "trilha": "padrao",
-                  "itens": [
-                    {
-                      "nome": "Frango assado ao molho mostarda e mel",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "mel"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal ovolacto-",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Escondidinho de ervilha gratinado",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Bolinho de ervilha",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Sopa",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Sopa de fubá",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Torrada",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Torrada",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Acompanhamentos",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Arroz branco e integral",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Feijão carioca",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Sobremesa",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Banana",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Bebida (refresco de)",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Acerola",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "data": "2026-12-02",
-          "refeicoes": [
-            {
-              "tipo": "cafe-da-manha",
-              "nome": "Café da manhã",
-              "observacao": "Mesa de apoio: água, achocolatado, açúcar e adoçante. Cardápio sujeito a alteração.",
-              "categorias": [
-                {
-                  "nome": "Bebidas",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Leite integral",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Café OU Chá",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Panificação",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Pão francês",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Pão careca",
-                      "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Pão integral",
-                      "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Gordura",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Manteiga",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Creme vegetal",
-                      "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Complemento",
-                  "trilha": "padrao",
-                  "itens": [
-                    {
-                      "nome": "Ovos mexidos",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Complemento ovolacto-",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Bebida láctea",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Complemento",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Caponata de berinjela",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Fruta",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Melão",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "tipo": "almoco",
-              "nome": "Almoço",
-              "observacao": "Mesa de apoio: água, farinha, molho de pimenta, vinagre, azeite e sal. Cardápio sujeito a alteração.",
-              "categorias": [
-                {
-                  "nome": "Salada 1",
-                  "trilha": null,
-                  "itens": [
-                    {
                       "nome": "Mix de folhas",
                       "alternativa": false,
                       "alergenicos": [],
@@ -1004,7 +985,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Abóbora ralada",
+                      "nome": "Berinjela com pimentões",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1028,7 +1009,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Strogonoff de frango",
+                      "nome": "Frango assado",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1040,10 +1021,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Iscas de soja ao sugo gratinadas",
+                      "nome": "Risoto de ervilha com queijo",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -1052,7 +1033,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Polpetone de quinoa",
+                      "nome": "Refogado de ervilha, couve-flor e vagem",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1064,7 +1045,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Batata sauté",
+                      "nome": "Legumes sauté (batata, chuchu e cenoura)",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1094,7 +1075,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Mexerica",
+                      "nome": "Abacaxi",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1106,7 +1087,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Manga",
+                      "nome": "Caju",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1125,7 +1106,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Repolho roxo",
+                      "nome": "Repolho com gergelim",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1137,7 +1118,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Tomate",
+                      "nome": "Rabanete",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1149,16 +1130,16 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Iogurte",
+                      "nome": "Manjericão",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     },
                     {
                       "nome": "Limão",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -1167,7 +1148,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Filé de peixe ao molho de ervas",
+                      "nome": "Peixe ao molho de moqueca",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1179,10 +1160,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Omelete caprese gratinada",
+                      "nome": "Omelete de legumes com soja gratinado",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -1191,7 +1172,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Bobó de legumes com soja",
+                      "nome": "Mix de grãos (soja e grão de bico)",
                       "alternativa": false,
                       "alergenicos": [
                         "soja"
@@ -1205,7 +1186,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme de legumes",
+                      "nome": "Creme de abóbora com especiarias",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1249,14 +1230,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Doce de banana",
+                      "nome": "Maçã",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Fruta",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
@@ -1267,7 +1242,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Manga",
+                      "nome": "Caju",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1279,7 +1254,7 @@
           ]
         },
         {
-          "data": "2026-12-03",
+          "data": "2026-12-17",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -1291,14 +1266,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -1317,21 +1286,29 @@
                     {
                       "nome": "Pão francês",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "trigo"
+                      ],
                       "alergenicos_status": "identificados"
                     },
                     {
                       "nome": "Pão careca",
                       "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Pão integral",
-                      "alternativa": true,
                       "alergenicos": [
                         "trigo"
                       ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Opção extra",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Milho cozido",
+                      "alternativa": false,
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -1347,7 +1324,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -1359,10 +1336,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Patê de frango",
+                      "nome": "Frango desfiado",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -1371,10 +1348,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Ovos mexidos",
+                      "nome": "Ricota temperada",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -1395,7 +1372,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Maçã",
+                      "nome": "Banana",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1414,7 +1391,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Acelga temperada",
+                      "nome": "Hakussai",
                       "alternativa": false,
                       "alergenicos": [
                         "soja"
@@ -1428,7 +1405,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Sunomono de rabanete",
+                      "nome": "Beterraba ralada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1440,7 +1417,13 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Ácido",
+                      "nome": "Ervas finas",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Limão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1452,7 +1435,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Carne de sol",
+                      "nome": "Ragu de carne",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1464,7 +1447,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Risoto de brócolis com couve e queijo",
+                      "nome": "Bife de soja ao sugo gratinado",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1476,11 +1459,9 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Almôndega de soja ao sugo",
+                      "nome": "Soja xadrez",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -1490,7 +1471,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Mandioca cozida",
+                      "nome": "Polenta com espinafre",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1520,8 +1501,14 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Banana",
+                      "nome": "Mix de doces",
                       "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Fruta",
+                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
@@ -1532,7 +1519,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Limão",
+                      "nome": "Uva",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1551,7 +1538,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alface crespa",
+                      "nome": "Alface roxa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1563,7 +1550,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Cenoura ralada",
+                      "nome": "Abobrinha cozida com salsinha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1575,13 +1562,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Chimichurri",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Limão",
+                      "nome": "Hortelã",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1593,7 +1574,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Isca de frango ao molho branco",
+                      "nome": "Strogonoff de frango",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1605,10 +1586,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Quibe de legumes com quinoa gratinado",
+                      "nome": "Delícia de lentilha",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -1617,7 +1598,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Refogado de grão de bico",
+                      "nome": "Charuto de couve com lentilha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1675,7 +1656,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Melancia",
+                      "nome": "Melão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1687,7 +1668,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Limão",
+                      "nome": "Uva",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1699,7 +1680,7 @@
           ]
         },
         {
-          "data": "2026-12-04",
+          "data": "2026-12-18",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -1711,14 +1692,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -1738,27 +1713,19 @@
                       "nome": "Pão francês",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Pão careca ou",
+                      "nome": "Pão careca",
                       "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Opção extra",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Bolo",
-                      "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Pão integral",
+                      "alternativa": true,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -1773,7 +1740,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -1785,10 +1752,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Iogurte natural",
+                      "nome": "Carne bovina moída",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -1809,7 +1776,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Geleia rústica de abacaxi e chia",
+                      "nome": "Pasta de ervilha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1821,7 +1788,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Banana",
+                      "nome": "Maçã",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1852,7 +1819,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Beterraba ralada",
+                      "nome": "Abóbora ralada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1888,7 +1855,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Omelete de cebola ao forno com queijo gratinada",
+                      "nome": "Omelete de vegetais com queijo gartinada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1900,7 +1867,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Feijoada vegetariana",
+                      "nome": "Feijoada Vegetariana",
                       "alternativa": false,
                       "alergenicos": [
                         "soja"
@@ -1914,11 +1881,9 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Farofa crocante",
+                      "nome": "Farofa de cebola",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -1958,7 +1923,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Uva",
+                      "nome": "Morango",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1977,7 +1942,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alface roxa",
+                      "nome": "Mix de folhas",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -1989,10 +1954,10 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Berinjela com azeitonas",
+                      "nome": "Caponata de berinjela",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -2001,11 +1966,9 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Chipotle",
+                      "nome": "Maracujá",
                       "alternativa": false,
-                      "alergenicos": [
-                        "pimenta"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -2015,7 +1978,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Silveirinha de carne",
+                      "nome": "Isca de carne acebolada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2027,7 +1990,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Nhoque ao molho branco com soja e queijo",
+                      "nome": "Baião de dois com queijo coalho",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -2053,7 +2016,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme de cebola e alho poró",
+                      "nome": "Sopa de tomate com aveia",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2097,7 +2060,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Abacaxi",
+                      "nome": "Mamão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2109,7 +2072,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Uva",
+                      "nome": "Morango",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2121,7 +2084,7 @@
           ]
         },
         {
-          "data": "2026-12-05",
+          "data": "2026-12-19",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -2133,14 +2096,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -2160,21 +2117,19 @@
                       "nome": "Pão francês",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
                       "nome": "Pão careca",
                       "alternativa": true,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
                       "nome": "Pão integral",
                       "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -2189,7 +2144,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -2201,10 +2156,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Queijo muçarela",
+                      "nome": "Ovos mexidos",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -2225,10 +2180,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Pasta de batata doce com amendoim",
+                      "nome": "Maionese de abacate",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -2280,15 +2235,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Mostarda e mel",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "mel"
-                      ],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Limão",
+                      "nome": "Alho e limão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2300,7 +2247,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Bife de carne bovina ao molho",
+                      "nome": "Torta de carne com calabresa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2312,10 +2259,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Hambúrguer de ervilha gratinado",
+                      "nome": "Lasanha de espinafre gratinada",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -2324,10 +2271,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Ervilha com couve- flor ao curry",
+                      "nome": "Cuscuz vegetariano",
                       "alternativa": false,
                       "alergenicos": [
-                        "pimenta"
+                        "soja"
                       ],
                       "alergenicos_status": "identificados"
                     }
@@ -2338,7 +2285,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Milho cozido",
+                      "nome": "Seleta de legumes (cenoura, vagem e abobrinha)",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2380,7 +2327,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Morango",
+                      "nome": "Tangerina",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2399,7 +2346,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Rúcula",
+                      "nome": "Alface lisa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2411,9 +2358,11 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Abóbora ralada",
+                      "nome": "Tabule",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "trigo"
+                      ],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -2423,13 +2372,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alho e limão",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Limão",
+                      "nome": "Salsa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2441,7 +2384,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Suíno com cebola caramelizada",
+                      "nome": "Suíno africano",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2453,7 +2396,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Ovos mexidos com castanhas",
+                      "nome": "Macarrão à bolonhesa de soja com queijo",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2465,9 +2408,11 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Bolinho de grão de bico",
+                      "nome": "Isca de soja ao sugo",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "soja"
+                      ],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -2477,7 +2422,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme de mandioca",
+                      "nome": "Creme de milho",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2521,7 +2466,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Maçã",
+                      "nome": "Abacaxi",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2533,7 +2478,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Morango",
+                      "nome": "Tangerina",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2545,7 +2490,7 @@
           ]
         },
         {
-          "data": "2026-12-06",
+          "data": "2026-12-20",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -2557,14 +2502,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -2583,21 +2522,29 @@
                     {
                       "nome": "Pão francês",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "trigo"
+                      ],
                       "alergenicos_status": "identificados"
                     },
                     {
                       "nome": "Pão careca",
                       "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Pão integral",
-                      "alternativa": true,
                       "alergenicos": [
                         "trigo"
                       ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Opção extra",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Tapioca",
+                      "alternativa": false,
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -2613,7 +2560,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -2625,10 +2572,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Carne moída",
+                      "nome": "Bebida láctea",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -2637,10 +2584,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Queijo minas",
+                      "nome": "Omelete de forno",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -2649,7 +2596,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Maionese de abacate",
+                      "nome": "Pasta de inhame com azeitona",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2680,7 +2627,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Repolho branco com gergelim",
+                      "nome": "Agrião",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2692,11 +2639,9 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Tabule",
+                      "nome": "Salada de feijão fradinho",
                       "alternativa": false,
-                      "alergenicos": [
-                        "trigo"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -2718,11 +2663,9 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Torta de frango",
+                      "nome": "Isca de frango acebolada",
                       "alternativa": false,
-                      "alergenicos": [
-                        "ovo"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -2732,10 +2675,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Delícia de lentilha",
+                      "nome": "Bolinho de mandioca com ervilha gratinado",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -2744,7 +2687,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Espaguete com abobrinha e soja ao sugo",
+                      "nome": "Bobó vegetariano",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2756,7 +2699,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Beterraba com salsinha",
+                      "nome": "Abóbora assada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2786,7 +2729,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Abacaxi",
+                      "nome": "Mexerica",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2798,7 +2741,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Laranja",
+                      "nome": "Maracujá",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2817,7 +2760,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Chicória",
+                      "nome": "Acelga",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2829,7 +2772,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Pepino em cubos com gergelim",
+                      "nome": "Picles de pepino",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2845,6 +2788,12 @@
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Limão",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -2853,11 +2802,9 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Cubos de carne ao molho de vinho",
+                      "nome": "Almôndegas de carne sugo",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -2867,7 +2814,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Cuscuz vegetariano com queijo minas",
+                      "nome": "Ovos mexidos com ervas",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -2891,7 +2838,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme verde de ervilha e couve",
+                      "nome": "Sopa de lentilha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2935,7 +2882,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Melão",
+                      "nome": "Melancia",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -2947,7 +2894,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Laranja",
+                      "nome": "Maracujá",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7460,10 +7407,10 @@
     {
       "id": "planaltina",
       "nome": "Planaltina",
-      "pdf": "https://ru.unb.br/wp-content/uploads/2026/11/Planaltina-Semana-03-30-11-a-06-12.pdf",
+      "pdf": "https://ru.unb.br/wp-content/uploads/2026/12/Planaltina-Semana-01-14-12-a-20-12.pdf",
       "dias": [
         {
-          "data": "2026-11-30",
+          "data": "2026-12-14",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -7475,14 +7422,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -7502,21 +7443,19 @@
                       "nome": "Pão francês",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
                       "nome": "Pão careca",
                       "alternativa": true,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
                       "nome": "Pão integral",
                       "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -7531,7 +7470,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -7543,7 +7482,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Carne desfiada",
+                      "nome": "Ovos mexidos com tomate e manjericão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7567,7 +7506,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Homus de grão de bico",
+                      "nome": "Geleia de maçã com chia e canela",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7598,7 +7537,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alface lisa com agrião",
+                      "nome": "Repolho roxo",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7610,7 +7549,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Picles de cebola",
+                      "nome": "Abobrinha ralada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7622,7 +7561,15 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Ácido",
+                      "nome": "Chipotle",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "pimenta"
+                      ],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Limão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7634,10 +7581,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Frango assado com manjericão",
+                      "nome": "Frango com creme de milho",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -7646,10 +7593,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Quiche de legumes e lentilha gratinada",
+                      "nome": "Quibe de legumes com quinoa gratinado",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -7658,7 +7605,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Refogado de lentilha, couve-flor e brócolis",
+                      "nome": "Tomate recheado com quinoa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7670,9 +7617,161 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Jardineira verde (chuchu e abobrinha)",
+                      "nome": "Cenoura cozida",
                       "alternativa": false,
                       "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Acompanhamentos",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Arroz branco e integral",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Feijão preto",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Sobremesa",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Maçã",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Bebida (refresco de)",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Jabuticaba",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "jantar",
+              "nome": "Jantar",
+              "observacao": "Mesa de apoio: água, farinha, molho de pimenta, vinagre, azeite e sal. Cardápio sujeito a alteração.",
+              "categorias": [
+                {
+                  "nome": "Salada 1",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Alface crespa",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Salada 2",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Cenoura ralada com passas",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Molho para salada",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Gengibre",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "soja"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal",
+                  "trilha": "padrao",
+                  "itens": [
+                    {
+                      "nome": "Bife de panela",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal ovolacto-",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Strogonoff de berinjela com cogumelos",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Nhoque à bolonhesa de soja",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "soja",
+                        "trigo"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Sopa",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Creme de cebola com alho poró",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Torrada",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Torrada",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "trigo"
+                      ],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -7718,7 +7817,272 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Morango",
+                      "nome": "Jabuticaba",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "data": "2026-12-15",
+          "refeicoes": [
+            {
+              "tipo": "cafe-da-manha",
+              "nome": "Café da manhã",
+              "observacao": "Mesa de apoio: água, achocolatado, açúcar e adoçante. Cardápio sujeito a alteração.",
+              "categorias": [
+                {
+                  "nome": "Bebidas",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Leite Integral OU Bebida de Soja",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Café OU Chá",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Panificação",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Pão francês",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Pão careca",
+                      "alternativa": true,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Pão integral",
+                      "alternativa": true,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Gordura",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Manteiga",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Creme Vegetal",
+                      "alternativa": true,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Complemento",
+                  "trilha": "padrao",
+                  "itens": [
+                    {
+                      "nome": "Patê de frango",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Complemento ovolacto-",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Queijo minas",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Complemento",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Homus de grão de bico",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Fruta",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Melão",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "almoco",
+              "nome": "Almoço",
+              "observacao": "Mesa de apoio: água, farinha, molho de pimenta, vinagre, azeite e sal. Cardápio sujeito a alteração.",
+              "categorias": [
+                {
+                  "nome": "Salada 1",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Alface com chicória",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Salada 2",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Tomate, cebola, pimentão em cubos",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Molho para salada",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Gengibre",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Limão",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal",
+                  "trilha": "padrao",
+                  "itens": [
+                    {
+                      "nome": "Suíno com cebola caramelizada",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "suino"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal ovolacto-",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Ovos mexidos com castanhas",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "oleaginosa"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Prato principal",
+                  "trilha": "vegetariano-estrito",
+                  "itens": [
+                    {
+                      "nome": "Bolinho de feijão branco com couve",
+                      "alternativa": false,
+                      "alergenicos": [
+                        "trigo"
+                      ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Guarnição",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Quibebe de mandioca",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Acompanhamentos",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Arroz branco e integral",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Feijão carioca",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Sobremesa",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Banana",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Bebida (refresco de)",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Goiaba",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7737,7 +8101,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Mix de folhas",
+                      "nome": "Acelga com agrião",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7749,7 +8113,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Beterraba ralada",
+                      "nome": "Beterraba cozida",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7761,7 +8125,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Hortelã",
+                      "nome": "Pesto",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7773,11 +8137,9 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Lagarto ao molho escuro",
+                      "nome": "Filé de frango ao molho bechamel",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -7787,9 +8149,11 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Baião de dois com queijo coalho",
+                      "nome": "Batalhoada",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "ovo"
+                      ],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -7799,11 +8163,9 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Tomate recheado com soja",
+                      "nome": "Guisado de lentilha",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -7813,7 +8175,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme de abóbora",
+                      "nome": "Creme de ervilha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7845,7 +8207,7 @@
                       "alergenicos_status": "identificados"
                     },
                     {
-                      "nome": "Feijão preto",
+                      "nome": "Feijão carioca",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7869,7 +8231,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Morango",
+                      "nome": "Goiaba",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7881,7 +8243,7 @@
           ]
         },
         {
-          "data": "2026-12-01",
+          "data": "2026-12-16",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -7893,14 +8255,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -7920,25 +8276,17 @@
                       "nome": "Pão francês",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Pão careca ou",
+                      "nome": "Pão careca",
                       "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Opção extra",
-                  "trilha": null,
-                  "itens": [
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
+                    },
                     {
-                      "nome": "Pão de queijo",
-                      "alternativa": false,
+                      "nome": "Pão integral",
+                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     }
@@ -7955,7 +8303,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -7967,7 +8315,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Frango desfiado",
+                      "nome": "Carne bovina desfiada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -7979,7 +8327,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Queijo minas",
+                      "nome": "Queijo muçarela",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -8022,426 +8370,6 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alface com chicória",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Salada 2",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Abobrinha cozida com orégano",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Molho para salada",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Chipotle",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Limão",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal",
-                  "trilha": "padrao",
-                  "itens": [
-                    {
-                      "nome": "Suíno ao molho de bacon",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal ovolacto-",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Ovos assados ao sugo",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "ovo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Berinjela recheada com homus de grão de bico",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Guarnição",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Cenoura refogada com salsinha",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Acompanhamentos",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Arroz branco e integral",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Feijão carioca",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Sobremesa",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Maçã",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Bebida (refresco de)",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Acerola",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "tipo": "jantar",
-              "nome": "Jantar",
-              "observacao": "Mesa de apoio: água, farinha, molho de pimenta, vinagre, azeite e sal. Cardápio sujeito a alteração.",
-              "categorias": [
-                {
-                  "nome": "Salada 1",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Acelga",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Salada 2",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Salada de macarrão",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Molho para salada",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Manjericão",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal",
-                  "trilha": "padrao",
-                  "itens": [
-                    {
-                      "nome": "Frango assado ao molho mostarda e mel",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "mel"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal ovolacto-",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Escondidinho de ervilha gratinado",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Prato principal",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Bolinho de ervilha",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Sopa",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Sopa de fubá",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Torrada",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Torrada",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Acompanhamentos",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Arroz branco e integral",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Feijão carioca",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Sobremesa",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Banana",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Bebida (refresco de)",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Acerola",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "data": "2026-12-02",
-          "refeicoes": [
-            {
-              "tipo": "cafe-da-manha",
-              "nome": "Café da manhã",
-              "observacao": "Mesa de apoio: água, achocolatado, açúcar e adoçante. Cardápio sujeito a alteração.",
-              "categorias": [
-                {
-                  "nome": "Bebidas",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Leite integral",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Café OU Chá",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Panificação",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Pão francês",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Pão careca",
-                      "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Pão integral",
-                      "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Gordura",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Manteiga",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Creme vegetal",
-                      "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Complemento",
-                  "trilha": "padrao",
-                  "itens": [
-                    {
-                      "nome": "Ovos mexidos",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Complemento ovolacto-",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Pasta de ricota",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Complemento",
-                  "trilha": "vegetariano-estrito",
-                  "itens": [
-                    {
-                      "nome": "Caponata de berinjela",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Fruta",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Melão",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "tipo": "almoco",
-              "nome": "Almoço",
-              "observacao": "Mesa de apoio: água, farinha, molho de pimenta, vinagre, azeite e sal. Cardápio sujeito a alteração.",
-              "categorias": [
-                {
-                  "nome": "Salada 1",
-                  "trilha": null,
-                  "itens": [
-                    {
                       "nome": "Mix de folhas",
                       "alternativa": false,
                       "alergenicos": [],
@@ -8454,7 +8382,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Abóbora ralada",
+                      "nome": "Berinjela com pimentões",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8478,7 +8406,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Strogonoff de frango",
+                      "nome": "Frango assado",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8490,10 +8418,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Iscas de soja ao sugo gratinadas",
+                      "nome": "Risoto de ervilha com queijo",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -8502,7 +8430,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Polpetone de quinoa",
+                      "nome": "Refogado de ervilha, couve-flor e vagem",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8514,7 +8442,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Batata sauté",
+                      "nome": "Legumes sauté (batata, chuchu e cenoura)",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8544,7 +8472,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Mexerica",
+                      "nome": "Abacaxi",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8556,7 +8484,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Manga",
+                      "nome": "Caju",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8575,7 +8503,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Repolho roxo",
+                      "nome": "Repolho com gergelim",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8587,7 +8515,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Tomate",
+                      "nome": "Rabanete",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8599,16 +8527,16 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Iogurte",
+                      "nome": "Manjericão",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     },
                     {
                       "nome": "Limão",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -8617,7 +8545,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Filé de peixe ao molho de ervas",
+                      "nome": "Peixe ao molho de moqueca",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8629,10 +8557,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Omelete caprese gratinada",
+                      "nome": "Omelete de legumes com soja gratinado",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -8641,7 +8569,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Bobó de legumes com soja",
+                      "nome": "Mix de grãos (soja e grão de bico)",
                       "alternativa": false,
                       "alergenicos": [
                         "soja"
@@ -8655,7 +8583,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme de legumes",
+                      "nome": "Creme de abóbora com especiarias",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8699,14 +8627,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Doce de banana",
+                      "nome": "Maçã",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Fruta",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
@@ -8717,7 +8639,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Manga",
+                      "nome": "Caju",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8729,7 +8651,7 @@
           ]
         },
         {
-          "data": "2026-12-03",
+          "data": "2026-12-17",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -8741,14 +8663,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -8767,21 +8683,29 @@
                     {
                       "nome": "Pão francês",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "trigo"
+                      ],
                       "alergenicos_status": "identificados"
                     },
                     {
                       "nome": "Pão careca",
                       "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Pão integral",
-                      "alternativa": true,
                       "alergenicos": [
                         "trigo"
                       ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Opção extra",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Milho cozido",
+                      "alternativa": false,
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -8797,7 +8721,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -8809,10 +8733,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Patê de frango",
+                      "nome": "Frango desfiado",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -8821,10 +8745,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Ovos mexidos",
+                      "nome": "Ricota temperada",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -8845,7 +8769,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Maçã",
+                      "nome": "Banana",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8864,7 +8788,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Acelga temperada",
+                      "nome": "Hakussai",
                       "alternativa": false,
                       "alergenicos": [
                         "soja"
@@ -8878,7 +8802,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Sunomono de rabanete",
+                      "nome": "Beterraba ralada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8890,7 +8814,13 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Ácido",
+                      "nome": "Ervas finas",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Limão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8902,7 +8832,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Carne de sol",
+                      "nome": "Ragu de carne",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8914,7 +8844,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Risoto de brócolis com couve e queijo",
+                      "nome": "Bife de soja ao sugo gratinado",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8926,11 +8856,9 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Almôndega de soja ao sugo",
+                      "nome": "Soja xadrez",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -8940,7 +8868,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Mandioca cozida",
+                      "nome": "Polenta com espinafre",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -8970,8 +8898,14 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Banana",
+                      "nome": "Mix de doces",
                       "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Fruta",
+                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
@@ -8982,7 +8916,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Limão",
+                      "nome": "Uva",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9001,7 +8935,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alface crespa",
+                      "nome": "Alface roxa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9013,7 +8947,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Cenoura ralada",
+                      "nome": "Abobrinha cozida com salsinha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9025,13 +8959,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Chimichurri",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Limão",
+                      "nome": "Hortelã",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9043,7 +8971,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Isca de frango ao molho branco",
+                      "nome": "Strogonoff de frango",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9055,10 +8983,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Quibe de legumes com quinoa gratinado",
+                      "nome": "Delícia de lentilha",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -9067,7 +8995,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Refogado de grão de bico",
+                      "nome": "Charuto de couve com lentilha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9125,7 +9053,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Melancia",
+                      "nome": "Melão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9137,7 +9065,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Limão",
+                      "nome": "Uva",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9149,7 +9077,7 @@
           ]
         },
         {
-          "data": "2026-12-04",
+          "data": "2026-12-18",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -9161,14 +9089,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -9188,27 +9110,19 @@
                       "nome": "Pão francês",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Pão careca ou",
+                      "nome": "Pão careca",
                       "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
-                    }
-                  ]
-                },
-                {
-                  "nome": "Opção extra",
-                  "trilha": null,
-                  "itens": [
-                    {
-                      "nome": "Bolo",
-                      "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Pão integral",
+                      "alternativa": true,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -9223,7 +9137,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -9235,10 +9149,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Iogurte natural",
+                      "nome": "Carne bovina moída",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -9259,7 +9173,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Geleia rústica de abacaxi e chia",
+                      "nome": "Pasta de ervilha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9271,7 +9185,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Banana",
+                      "nome": "Maçã",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9302,7 +9216,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Beterraba ralada",
+                      "nome": "Abóbora ralada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9338,7 +9252,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Omelete de cebola ao forno com queijo gratinada",
+                      "nome": "Omelete de vegetais com queijo gartinada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9350,7 +9264,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Feijoada vegetariana",
+                      "nome": "Feijoada Vegetariana",
                       "alternativa": false,
                       "alergenicos": [
                         "soja"
@@ -9364,11 +9278,9 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Farofa crocante",
+                      "nome": "Farofa de cebola",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -9408,7 +9320,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Uva",
+                      "nome": "Morango",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9427,7 +9339,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alface roxa",
+                      "nome": "Mix de folhas",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9439,10 +9351,10 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Berinjela com azeitonas",
+                      "nome": "Caponata de berinjela",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -9451,11 +9363,9 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Chipotle",
+                      "nome": "Maracujá",
                       "alternativa": false,
-                      "alergenicos": [
-                        "pimenta"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -9465,10 +9375,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Hambúrguer gratinado",
+                      "nome": "Isca de carne acebolada",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -9477,7 +9387,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Nhoque ao molho branco com soja e queijo",
+                      "nome": "Baião de dois com queijo coalho",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -9503,7 +9413,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme de cebola e alho poró",
+                      "nome": "Sopa de tomate com aveia",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9547,7 +9457,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Abacaxi",
+                      "nome": "Mamão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9559,7 +9469,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Uva",
+                      "nome": "Morango",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9571,7 +9481,7 @@
           ]
         },
         {
-          "data": "2026-12-05",
+          "data": "2026-12-19",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -9583,14 +9493,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -9610,21 +9514,19 @@
                       "nome": "Pão francês",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
                       "nome": "Pão careca",
                       "alternativa": true,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     },
                     {
                       "nome": "Pão integral",
                       "alternativa": true,
-                      "alergenicos": [
-                        "trigo"
-                      ],
-                      "alergenicos_status": "identificados"
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -9639,7 +9541,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -9651,10 +9553,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Queijo muçarela",
+                      "nome": "Ovos mexidos",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -9663,7 +9565,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Bebida láctea",
+                      "nome": "Pasta de ricota",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -9675,10 +9577,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Pasta de batata doce com amendoim",
+                      "nome": "Maionese de abacate",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -9730,15 +9632,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Mostarda e mel",
-                      "alternativa": false,
-                      "alergenicos": [
-                        "mel"
-                      ],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Limão",
+                      "nome": "Alho e limão",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9750,7 +9644,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Bife de carne bovina ao molho",
+                      "nome": "Torta de carne com calabresa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9762,10 +9656,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Hambúrguer de ervilha gratinado",
+                      "nome": "Lasanha de espinafre gratinada",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -9774,10 +9668,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Ervilha com couve- flor ao curry",
+                      "nome": "Cuscuz vegetariano",
                       "alternativa": false,
                       "alergenicos": [
-                        "pimenta"
+                        "soja"
                       ],
                       "alergenicos_status": "identificados"
                     }
@@ -9788,7 +9682,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Milho cozido",
+                      "nome": "Seleta de legumes (cenoura, vagem e abobrinha)",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9830,7 +9724,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Morango",
+                      "nome": "Tangerina",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9849,7 +9743,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Rúcula",
+                      "nome": "Alface lisa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9861,9 +9755,11 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Abóbora ralada",
+                      "nome": "Tabule",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "trigo"
+                      ],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -9873,13 +9769,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Alho e limão",
-                      "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Limão",
+                      "nome": "Salsa",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9891,7 +9781,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Suíno com cebola caramelizada",
+                      "nome": "Suíno africano",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9903,7 +9793,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Ovos mexidos com castanhas",
+                      "nome": "Macarrão à bolonhesa de soja com queijo",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9915,9 +9805,11 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Bolinho de grão de bico",
+                      "nome": "Isca de soja ao sugo",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "soja"
+                      ],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -9927,7 +9819,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme de mandioca",
+                      "nome": "Creme de milho",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9971,7 +9863,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Maçã",
+                      "nome": "Abacaxi",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9983,7 +9875,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Morango",
+                      "nome": "Tangerina",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -9995,7 +9887,7 @@
           ]
         },
         {
-          "data": "2026-12-06",
+          "data": "2026-12-20",
           "refeicoes": [
             {
               "tipo": "cafe-da-manha",
@@ -10007,14 +9899,8 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Leite integral",
+                      "nome": "Leite Integral OU Bebida de Soja",
                       "alternativa": false,
-                      "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
-                    },
-                    {
-                      "nome": "Bebida de soja",
-                      "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
                     },
@@ -10033,21 +9919,29 @@
                     {
                       "nome": "Pão francês",
                       "alternativa": false,
-                      "alergenicos": [],
+                      "alergenicos": [
+                        "trigo"
+                      ],
                       "alergenicos_status": "identificados"
                     },
                     {
                       "nome": "Pão careca",
                       "alternativa": true,
-                      "alergenicos": [],
-                      "alergenicos_status": "identificados"
-                    },
-                    {
-                      "nome": "Pão integral",
-                      "alternativa": true,
                       "alergenicos": [
                         "trigo"
                       ],
+                      "alergenicos_status": "identificados"
+                    }
+                  ]
+                },
+                {
+                  "nome": "Opção extra",
+                  "trilha": null,
+                  "itens": [
+                    {
+                      "nome": "Tapioca",
+                      "alternativa": false,
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -10063,7 +9957,7 @@
                       "alergenicos_status": "indeterminado"
                     },
                     {
-                      "nome": "Creme vegetal",
+                      "nome": "Creme Vegetal",
                       "alternativa": true,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -10075,10 +9969,10 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Carne moída",
+                      "nome": "Bebida láctea",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -10087,10 +9981,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Queijo minas",
+                      "nome": "Omelete de forno",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "indeterminado"
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -10099,7 +9993,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Maionese de abacate",
+                      "nome": "Pasta de inhame com azeitona",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10130,7 +10024,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Repolho branco com gergelim",
+                      "nome": "Agrião",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10142,11 +10036,9 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Tabule",
+                      "nome": "Salada de feijão fradinho",
                       "alternativa": false,
-                      "alergenicos": [
-                        "trigo"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -10168,11 +10060,9 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Torta de frango",
+                      "nome": "Isca de frango acebolada",
                       "alternativa": false,
-                      "alergenicos": [
-                        "ovo"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -10182,10 +10072,10 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Delícia de lentilha",
+                      "nome": "Bolinho de mandioca com ervilha gratinado",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -10194,7 +10084,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Espaguete com abobrinha e soja ao sugo",
+                      "nome": "Bobó vegetariano",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10206,7 +10096,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Beterraba com salsinha",
+                      "nome": "Abóbora assada",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10236,7 +10126,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Abacaxi",
+                      "nome": "Mexerica",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10248,7 +10138,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Laranja",
+                      "nome": "Maracujá",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10267,7 +10157,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Chicória",
+                      "nome": "Acelga",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10279,7 +10169,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Pepino em cubos com gergelim",
+                      "nome": "Picles de pepino",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10295,6 +10185,12 @@
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
+                    },
+                    {
+                      "nome": "Limão",
+                      "alternativa": false,
+                      "alergenicos": [],
+                      "alergenicos_status": "identificados"
                     }
                   ]
                 },
@@ -10303,11 +10199,9 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Cubos de carne ao molho de vinho",
+                      "nome": "Almôndegas de carne sugo",
                       "alternativa": false,
-                      "alergenicos": [
-                        "soja"
-                      ],
+                      "alergenicos": [],
                       "alergenicos_status": "identificados"
                     }
                   ]
@@ -10317,7 +10211,7 @@
                   "trilha": "vegetariano-estrito",
                   "itens": [
                     {
-                      "nome": "Cuscuz vegetariano com queijo minas",
+                      "nome": "Ovos mexidos com ervas",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "indeterminado"
@@ -10341,7 +10235,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Creme verde de ervilha e couve",
+                      "nome": "Sopa de lentilha",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10385,7 +10279,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Melão",
+                      "nome": "Melancia",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
@@ -10397,7 +10291,7 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Laranja",
+                      "nome": "Maracujá",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
