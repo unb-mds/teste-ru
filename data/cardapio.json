@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T04:01:32Z",
+  "gerado_em": "2026-12-16T19:14:43Z",
   "fonte": "https://ru.unb.br/cardapio-refeitorio/",
   "semana": {
     "inicio": "2026-12-14",
@@ -10,7 +10,7 @@
     {
       "id": "darcy-ribeiro",
       "nome": "Darcy Ribeiro",
-      "pdf": "https://ru.unb.br/wp-content/uploads/2026/12/Darcy-Ribeiro-Semana-01-14-12-a-20-12-6.pdf",
+      "pdf": "https://ru.unb.br/wp-content/uploads/2026/12/Darcy-Ribeiro-Semana-01-14-12-a-20-12-8.pdf",
       "dias": [
         {
           "data": "2026-12-14",
@@ -1234,10 +1234,16 @@
                   "trilha": null,
                   "itens": [
                     {
-                      "nome": "Maçã",
+                      "nome": "Mousse de chocolate",
                       "alternativa": false,
                       "alergenicos": [],
-                      "alergenicos_status": "identificados"
+                      "alergenicos_status": "indeterminado"
+                    },
+                    {
+                      "nome": "Maçã",
+                      "alternativa": true,
+                      "alergenicos": [],
+                      "alergenicos_status": "indeterminado"
                     }
                   ]
                 },
@@ -1756,7 +1762,7 @@
                   "trilha": "padrao",
                   "itens": [
                     {
-                      "nome": "Carne bovina desfiada",
+                      "nome": "Carne bovina moída",
                       "alternativa": false,
                       "alergenicos": [],
                       "alergenicos_status": "identificados"
